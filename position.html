@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Position Demo</title>
+
+<style>
+
+body{
+    font-family:Arial, sans-serif;
+    margin:0;
+}
+
+
+.box{
+    width:150px;
+    height:100px;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:20px;
+}
+
+
+.static{
+    background:red;
+    position:static;
+   
+}
+
+.relative{
+    background:blue;
+    position:relative;
+    right:10px;
+    left:50px;
+    
+}
+
+.parent{
+    width:400px;
+    height:200px;
+    border:2px solid black;
+    position:relative;
+    margin:20px;
+}
+
+.absolute{
+    background:green;
+    position:absolute;
+    top:30px;
+    right:30px;
+}
+
+
+.fixed{
+    background:purple;
+    position:fixed;
+    top:20px;
+    right:20px;
+}
+
+
+.sticky{
+    background:orange;
+    position:sticky;
+    top:0;
+}
+
+
+.content{
+    height:1000px;
+    padding:20px;
+}
+
+</style>
+</head>
+<body>
+
+<h1 style="text-align:center;">CSS Position Demo</h1>
+
+
+<div class="box static">
+    Static
+</div>
+<div class="box relative">
+    Relative
+</div>
+
+<div class="parent">
+    Parent (Relative)
+
+    <div class="box absolute">
+        Absolute
+    </div>
+</div>
+
+<div class="box fixed">
+    Fixed
+</div>
+
+
+<div class="box sticky">
+    Sticky
+</div>
+
+<div class="content">
+    <h2>Scroll Down</h2>
+    <p>
+        This content is added to demonstrate
+        Fixed and Sticky positioning.
+    </p>
+</div>
+
+</body>
+</html>

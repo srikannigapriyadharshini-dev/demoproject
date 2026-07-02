@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body{
+    text-align:center;
+    font-family:Arial;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+}
+
+.box{
+    width:150px;
+    height:150px;
+    background:violet;
+    transition:2s;
+}
+
+
+.box1:hover{
+    background:red;
+}
+
+.box2:hover{
+    transform:scale(1.3);
+}
+
+/* Rotate */
+.box3:hover{
+    transform:rotate(180deg);
+}
+
+</style>
+</head>
+<body>
+
+<h1>Transition Examples</h1>
+
+<div class="container">
+
+<div class="box box1">Color</div>
+
+<div class="box box2">Scale</div>
+
+<div class="box box3">Rotate</div>
+
+</div>
+
+</body>
+</html>

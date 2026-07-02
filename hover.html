@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hover Effects Demo</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+h1{
+    margin: 20px;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.box{
+    width: 150px;
+    height: 150px;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    transition: 1s;
+}
+
+
+.bg:hover{
+    background-color: rgb(21, 255, 0);
+    cursor: pointer;
+}
+
+
+.text:hover{
+    color: white;
+    background-color: black;
+    cursor:pointer;
+}
+
+.scale:hover{
+    transform: scale(1.2);
+    cursor:crosshair;
+}
+
+.rotate:hover{
+    transform: rotate(180deg);
+    cursor:alias;
+}
+
+.translate:hover{
+    transform: translateX(50px);
+}
+
+.radius:hover{
+    border-radius: 50%;
+}
+
+.shadow:hover{
+    box-shadow: 0px 0px 30px rgb(14, 17, 228);
+   
+}
+
+.opacity:hover{
+    opacity: 0.2;
+}
+
+.width:hover{
+    width: 100px;
+}
+
+.multi:hover{
+    transform: scale(1.1);
+    background-color: crimson;
+    color: white;
+    cursor:pointer;
+    border-radius: 50px;
+}
+
+</style>
+</head>
+<body>
+
+<h1>CSS Hover Effects</h1>
+
+<div class="container">
+
+<div class="box bg">Background</div>
+
+<div class="box text">Text Color</div>
+
+<div class="box scale">Scale</div>
+
+<div class="box rotate">Rotate</div>
+
+<div class="box translate">Translate</div>
+
+<div class="box radius">Radius</div>
+
+<div class="box shadow">Shadow</div>
+
+<div class="box opacity">Opacity</div>
+
+<div class="box width">Width</div>
+
+<div class="box multi">Multiple</div>
+
+</div>
+
+</body>
+</html>
